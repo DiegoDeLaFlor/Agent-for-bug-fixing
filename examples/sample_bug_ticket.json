@@ -1,0 +1,8 @@
+{
+  "ticket_id": "BUG-101",
+  "title": "Calculation returns incorrect total",
+  "expected_behavior": "Total should include tax after discount",
+  "actual_behavior": "Tax is computed before discount, leading to higher totals",
+  "search_terms": ["tax", "discount", "total"],
+  "test_target": "tests"
+}
